@@ -7,9 +7,7 @@ confirm-close-surface = false
 shell-integration = fish
 # custom-shader = shaders/paper2.glsl
 
-# theme = token-dark
-theme = Gruvbox Light Hard
-background = #fcfbf0
+theme = Black Metal (Venom)
 
 font-family = jetbrains mono
 # font-family = AnnotationM NF

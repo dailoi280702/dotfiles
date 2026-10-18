@@ -21,7 +21,7 @@ opt.writebackup = false
 opt.wrap = false
 opt.nu = true
 opt.rnu = true
-opt.background = "light"
+opt.background = "dark"
 
 vim.filetype.add({ extension = { tf = "terraform", tfstate = "terraform" } })
 vim.filetype.add({
@@ -48,11 +48,8 @@ vim.keymap.set("n", "<leader>tc", "<cmd>ColorizerToggle<cr>", { desc = "Toggle C
 
 --: Colorscheme
 vim.pack.add({
-	-- "https://github.com/ThorstenRhau/token",
-	-- "https://github.com/vague-theme/vague.nvim",
 	"https://github.com/ellisonleao/gruvbox.nvim",
-	"https://github.com/sainnhe/everforest",
-	"https://github.com/sainnhe/gruvbox-material",
+	"https://github.com/metalelf0/black-metal-theme-neovim",
 })
 
 vim.api.nvim_create_autocmd("ColorScheme", {
@@ -62,22 +59,32 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 	end,
 })
 
-vim.api.nvim_create_autocmd("ColorScheme", {
-	pattern = "retrobox,gruvbox,everforest,gruvbox-material",
-	callback = function()
-		vim.api.nvim_set_hl(0, "Normal", { bg = "#FCFBF0" })
-	end,
-})
-
 -- require("vague").setup({
 -- 	transparent = false, -- If true, background is not set
 -- 	bold = false, -- Disable bold globally
 -- 	italic = false, -- Disable italic globally
 -- })
 
-require("gruvbox").setup({ contrast = "hard" })
+require("gruvbox").setup({
+	bold = false,
+	italic = {
+		strings = false,
+		emphasis = false,
+		comments = false,
+		operators = false,
+		folds = false,
+	},
+	strikethrough = true,
+	invert_selection = true,
+	invert_signs = true,
+	invert_tabline = true,
+	inverse = true,
+	palette_overrides = {},
+	overrides = {},
+	transparent_mode = true,
+})
 
-vim.cmd.colorscheme("everforest")
+vim.cmd.colorscheme("venom")
 --:
 
 --: Arborist
