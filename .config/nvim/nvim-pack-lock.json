@@ -1,36 +1,28 @@
 {
   "plugins": {
     "arborist.nvim": {
-      "rev": "fdeef56c2840c6772b9f68c5774ed87e9340ec7d",
+      "rev": "6b546dbdc0c01c19dcf9a2af5f637eb4c8f88c81",
       "src": "https://github.com/arborist-ts/arborist.nvim"
     },
-    "black-metal-theme-neovim": {
-      "rev": "227a4cb11980928274c74cdc6e3f4b9b5e329512",
-      "src": "https://github.com/metalelf0/black-metal-theme-neovim"
-    },
     "blink.cmp": {
-      "rev": "8219b58f1c11a2fb1644d3c7116c509fa8348ec0",
+      "rev": "548789e0c5c799405d78fca3c89b2f855c1e5d10",
       "src": "https://github.com/saghen/blink.cmp"
     },
     "blink.lib": {
-      "rev": "fd9a48ebbe6ec30d5dfcc5b42c243941ccdca1aa",
+      "rev": "e53ebc7dbb1794c97788c85c7c6100c0403ff586",
       "src": "https://github.com/saghen/blink.lib"
     },
     "friendly-snippets": {
-      "rev": "b4d01b0fdf3c9a549961c2f9ffe8dc09be166219",
+      "rev": "7a1c9f7897a4eb078b157a04c7af81e5869215b1",
       "src": "https://github.com/rafamadriz/friendly-snippets"
     },
     "fzf-lua": {
-      "rev": "13bb178a299f7493dd64427a58e61904c4b58ecb",
+      "rev": "ab9617d6f61075aec53d648416d61aa9c0b1f8cf",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "gitsigns.nvim": {
-      "rev": "8d79f2410c76e62b92e51c28c82e28c1c5a3daeb",
+      "rev": "3a807e2df9b8cf65997d49d41842d6229b484eed",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
-    },
-    "gruvbox.nvim": {
-      "rev": "154eb5ff5b96d0641307113fa385eaf0d36d9796",
-      "src": "https://github.com/ellisonleao/gruvbox.nvim"
     },
     "guard-collection": {
       "rev": "edf6c86c06badc972964dadb7fd469022690cbf0",
@@ -41,11 +33,11 @@
       "src": "https://github.com/nvimdev/guard.nvim"
     },
     "indent-blankline.nvim": {
-      "rev": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
+      "rev": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
       "src": "https://github.com/lukas-reineke/indent-blankline.nvim"
     },
     "mason-lspconfig.nvim": {
-      "rev": "49b16d699f9ca83184330c6eb886737a27f23bdd",
+      "rev": "761d376b5fbe6b21f659432ffadc1205c660176c",
       "src": "https://github.com/mason-org/mason-lspconfig.nvim"
     },
     "mason.nvim": {
@@ -53,27 +45,27 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.ai": {
-      "rev": "cb02c5444613475b7edf0c8dc98264c1c857aa6e",
+      "rev": "813d10a43d5d4eda4816e6a27eb6bf6250f75ea8",
       "src": "https://github.com/nvim-mini/mini.ai"
     },
     "mini.comment": {
-      "rev": "27a29d6b949b9497f80a0a03421e89fed71d8c37",
+      "rev": "849c243e0fc5265c95e751cf8ece23f20daa4dd5",
       "src": "https://github.com/nvim-mini/mini.comment"
     },
     "mini.cursorword": {
-      "rev": "d06a70d2779851b2119459943312a4215039b153",
+      "rev": "fee9913b2a3c236704e1b53b54b0392e5769f20c",
       "src": "https://github.com/nvim-mini/mini.cursorword"
     },
     "mini.icons": {
-      "rev": "98faae31e9be1cc054ae63485e58ceb185efcad0",
+      "rev": "5d58117d176c133f4cb5585ec8cb3450881c89a0",
       "src": "https://github.com/nvim-mini/mini.icons"
     },
     "mini.misc": {
-      "rev": "0524e8f7191782609374df6bcf9e607021ceccb1",
+      "rev": "f2690f2d2b0f3dceaa4ead03695bbb8d00306f2a",
       "src": "https://github.com/nvim-mini/mini.misc"
     },
     "mini.statusline": {
-      "rev": "127997ebef7ef632161203b960c5ef9d158f4810",
+      "rev": "5b71f198cf3a2039d1786362274316841379b665",
       "src": "https://github.com/nvim-mini/mini.statusline"
     },
     "nvim-colorizer.lua": {
@@ -81,7 +73,7 @@
       "src": "https://github.com/NvChad/nvim-colorizer.lua"
     },
     "nvim-lspconfig": {
-      "rev": "ffd261c09c3dabd0bf1a438f47a8ae3b22f3c3ff",
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-ts-context-commentstring": {
@@ -93,15 +85,19 @@
       "src": "https://github.com/kevinhwang91/nvim-ufo"
     },
     "oil.nvim": {
-      "rev": "b73018b75affd13fa38e2fc94ef753b465f770d7",
+      "rev": "b01b38ee78db96404c139f6c8f50a44be55fe66e",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "promise-async": {
       "rev": "119e8961014c9bfaf1487bf3c2a393d254f337e2",
       "src": "https://github.com/kevinhwang91/promise-async"
     },
+    "sage.nvim": {
+      "rev": "ec88253e53588bddfa4a7cb53898a48a801acfd1",
+      "src": "https://github.com/vimcolorschemes/sage.nvim"
+    },
     "token": {
-      "rev": "1538e1eadcbc9eb465b33bab71eec48c8bed0b76",
+      "rev": "a2804b1785d859c66c7d7890bd4b1403a8f048c1",
       "src": "https://github.com/ThorstenRhau/token"
     }
   }

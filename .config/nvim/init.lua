@@ -48,8 +48,9 @@ vim.keymap.set("n", "<leader>tc", "<cmd>ColorizerToggle<cr>", { desc = "Toggle C
 
 --: Colorscheme
 vim.pack.add({
-	"https://github.com/ellisonleao/gruvbox.nvim",
-	"https://github.com/metalelf0/black-metal-theme-neovim",
+	"https://github.com/ThorstenRhau/token",
+	"https://github.com/vimcolorschemes/sage.nvim",
+	-- "https://github.com/rebelot/kanagawa.nvim",
 })
 
 vim.api.nvim_create_autocmd("ColorScheme", {
@@ -59,32 +60,7 @@ vim.api.nvim_create_autocmd("ColorScheme", {
 	end,
 })
 
--- require("vague").setup({
--- 	transparent = false, -- If true, background is not set
--- 	bold = false, -- Disable bold globally
--- 	italic = false, -- Disable italic globally
--- })
-
-require("gruvbox").setup({
-	bold = false,
-	italic = {
-		strings = false,
-		emphasis = false,
-		comments = false,
-		operators = false,
-		folds = false,
-	},
-	strikethrough = true,
-	invert_selection = true,
-	invert_signs = true,
-	invert_tabline = true,
-	inverse = true,
-	palette_overrides = {},
-	overrides = {},
-	transparent_mode = true,
-})
-
-vim.cmd.colorscheme("venom")
+vim.cmd.colorscheme("token-meridian")
 --:
 
 --: Arborist
@@ -183,7 +159,7 @@ local servers = {
 	"html",
 	"ltex",
 	"gopls",
-	"sqlls",
+	"sqls",
 	"bashls",
 	"pyright",
 	"zls",
